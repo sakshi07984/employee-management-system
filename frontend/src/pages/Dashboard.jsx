@@ -11,7 +11,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
 import EmployeeTable from "../components/EmployeeTable.jsx";
-import StateCard from "../components/stateCard.jsx";
+import StateCard from "../components/StateCard.jsx";
 import {
     deleteEmployee,
     getEmployees,
